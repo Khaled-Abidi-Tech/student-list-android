@@ -39,3 +39,11 @@ Open the project in Android Studio, sync Gradle, and run the `app` configuration
 On Windows, use `gradlew.bat` instead.
 
 The app targets Android 8.0 and later (`minSdk 26`) and keeps its sample data in memory rather than a database.
+
+## Présentation française
+
+Application Android native de gestion d’une liste fictive : ajout, suppression, navigation vers une fiche et restauration de l’état après recréation de l’activité.
+
+## Portfolio professionnel / Developer portfolio
+
+[Case studies · Études de cas](https://khaled-abidi-tech.github.io/#projects)
